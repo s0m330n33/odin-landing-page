@@ -59,7 +59,23 @@ button {
     justify-content: space-between;
     max-width: 1200px;
     flex: 1 auto;
-    margin: 96px 0;
+    margin: 92px 0;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 400px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.hero-right {
+    display: flex;
+    flex-grow: 0;
+    flex-basis: 600px;
+    justify-content: center;
+    align-items: center;
 }
 
 button,
@@ -76,4 +92,12 @@ button {
 
 .cta-right button {
     border: white solid 2px;
+}
+
+.info-txt {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    margin-top: 92px;
 }
