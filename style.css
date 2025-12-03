@@ -42,7 +42,8 @@ ul {
 }
 
 .hero p,
-nav li {
+nav li,
+button {
     font-size: 18px;
     color: #E5E7EB;
 }
@@ -59,4 +60,20 @@ nav li {
     max-width: 1200px;
     flex: 1 auto;
     margin: 96px 0;
+}
+
+button,
+.cta {
+    background-color: #3882F6;
+}
+
+button {
+    border-radius: 3px;
+    border: 0;
+    height: 50px;
+    width: 200px;
+}
+
+.cta-right button {
+    border: white solid 2px;
 }
