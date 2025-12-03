@@ -138,3 +138,32 @@ button {
 .info-section {
     margin: 96px 0;
 }
+
+.testimonial-wrapper {
+    background-color:#E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+}
+
+.testimonial-container {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    align-items: center;
+    justify-content: center;
+    margin: 96px auto;
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+}
+
+.testimonial {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.author {
+    align-self: flex-end;
+}
